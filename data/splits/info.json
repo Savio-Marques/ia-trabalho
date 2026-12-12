@@ -1,0 +1,24 @@
+{
+  "fonte_dos_rotulos": "revisado",
+  "tamanhos": {
+    "train": 1138,
+    "val": 241,
+    "test": 241
+  },
+  "quase_duplicatas_removidas_do_treino": 65,
+  "temas": [
+    "assistencia_estudantil",
+    "bibliotecas",
+    "ingresso",
+    "institucional",
+    "pesquisa_extensao",
+    "pos_graduacao",
+    "sistemas_ti",
+    "vida_academica"
+  ],
+  "sha256": {
+    "train": "493baceca43a",
+    "val": "6c7b8b61630f",
+    "test": "43cece03c127"
+  }
+}

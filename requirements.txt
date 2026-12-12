@@ -1,0 +1,12 @@
+requests
+beautifulsoup4
+trafilatura
+pandas
+openpyxl
+scikit-learn
+spacy
+matplotlib
+joblib
+torch
+transformers
+gradio
