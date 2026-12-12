@@ -2,6 +2,10 @@
 
 Trabalho final de Inteligência Artificial (UFC). Um classificador de tema treinado com trechos dos sites oficiais da UFC, usado por um assistente que responde com o trecho oficial mais relevante e o link de origem.
 
+> **Vídeo de Apresentação — [Projeto Final IA (Assistir no YouTube)](https://www.youtube.com/watch?v=H7D7PEmZrqg)**
+>
+> [![Projeto Final IA - Assistir no YouTube](https://img.youtube.com/vi/H7D7PEmZrqg/hqdefault.jpg)](https://www.youtube.com/watch?v=H7D7PEmZrqg)
+
 - [docs/DATASHEET.md](docs/DATASHEET.md): documentação formal do dataset final (coleta, rotulagem, Kappa, splits sem vazamento, LGPD e verificação de ausência de dataset público).
 
 ## Como rodar na sua máquina
